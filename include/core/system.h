@@ -25,11 +25,19 @@ typedef struct Surgery_Memory
 } Surgery_Memory;
 
 
+typedef struct Surgery_Library
+{
+    Surgery_Any (*Load)(const Surgery_Char* filepath, Surgery_Any extra, Surgery_Result *result);
+    void (*Unload)(Surgery_Any libray, Surgery_Result *result);
+    Surgery_Any (*GetSymbol)(Surgery_Any library, const Surgery_Char* name, Surgery_Result *result);
+} Surgery_Library;
+
 
 
 typedef struct Surgery_System
 {
     Surgery_Memory memory;
+    Surgery_Library library;
 } Surgery_System;
 
 
