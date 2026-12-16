@@ -33,9 +33,9 @@ Surgery_Any surgery_HeapAllocate(Surgery_Size size)
     }
 
 
-    if (surgery__system->memory.allocator.HeapAllocate)
+    if (surgery__system->memory.heap.Allocate)
     {
-        return surgery__system->memory.allocator.HeapAllocate(size);
+        return surgery__system->memory.heap.Allocate(size);
     }
 
     return surgery__HeapAllocator(size);
@@ -49,9 +49,9 @@ void surgery_HeapFree(Surgery_Any memory)
         return;   
     }
 
-    if (surgery__system->memory.allocator.HeapFree)
+    if (surgery__system->memory.heap.Free)
     {
-        surgery__system->memory.allocator.HeapFree(memory);
+        surgery__system->memory.heap.Free(memory);
         return;
     }
 

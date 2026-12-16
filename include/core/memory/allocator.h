@@ -3,8 +3,8 @@
 
 
 
-#include "core/defs.h"
-#include "core/types.h"
+#include "core/library/defs.h"
+#include "core/library/types.h"
 
 
 
@@ -12,7 +12,7 @@
 
 
 Surgery_Any surgery_HeapAllocate(Surgery_Size size);
-Surgery_Any surgery_HeapFree(Surgery_Any memory);
+void surgery_HeapFree(Surgery_Any memory);
 
 
 

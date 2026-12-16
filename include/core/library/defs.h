@@ -4,10 +4,13 @@
 
 
 
-
+#define SURGERY_NONE (0)
 #define SURGERY_NULL ((void*)0)
 
-// some helper macros for redability
+#define SURGERY_U_LITERAL(x)  x##u
+
+
+/* some helper macros for redability */
 #define SURGERY_INTERNAL    static
 #define SURGERY_STATIC      static
 #define SURGERY_INLINE      inline
